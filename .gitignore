@@ -1,0 +1,36 @@
+# Virtual Environments
+signify_env/
+signify_env_backup/
+venv/
+.venv/
+env/
+
+# Secrets & Environment Variables (CRITICAL)
+.env
+.env.*
+
+# Large Training Data & Local-Only Files
+custom_asl_dataset.csv
+requirements-local.txt
+
+# Python Cache & Build Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# custom ignore rules
+*.log
+Procfile
+app.py
+/static/
+/templates/
+gesture_model.pkl
