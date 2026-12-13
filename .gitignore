@@ -11,7 +11,7 @@ env/
 
 # Large Training Data & Local-Only Files
 custom_asl_dataset.csv
-requirements-local.txt
+# requirements-local.txt
 
 # Python Cache & Build Artifacts
 __pycache__/
